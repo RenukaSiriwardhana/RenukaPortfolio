@@ -81,15 +81,15 @@ export default function Contact() {
         <motion.form initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="glass-card p-8 rounded-2xl flex flex-col gap-6">
           <div className="flex flex-col gap-2">
             <label className="text-sm text-slate-300 font-medium">Your Name</label>
-            <input type="text" className="bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="John Doe" />
+            <input type="text" className="bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Enter your name" />
           </div>
           <div className="flex flex-col gap-2">
             <label className="text-sm text-slate-300 font-medium">Email Address</label>
-            <input type="email" className="bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="john@example.com" />
+            <input type="email" className="bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Enter your email" />
           </div>
           <div className="flex flex-col gap-2">
             <label className="text-sm text-slate-300 font-medium">Message</label>
-            <textarea rows={4} className="bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-cyan-400 transition-colors resize-none" placeholder="Hello, I'd like to talk about..."></textarea>
+            <textarea rows={4} className="bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-cyan-400 transition-colors resize-none" placeholder="Enter your message"></textarea>
           </div>
           <button type="button" className="bg-gradient-to-r from-cyan-500 to-blue-500 text-[#050a14] font-bold py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity mt-2">
             Send Message <Send className="w-4 h-4" />
