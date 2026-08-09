@@ -53,7 +53,7 @@ export default function Hero() {
             <a href="#projects" className="px-6 py-3 rounded-lg bg-cyan-500 text-[#050a14] font-semibold flex items-center gap-2 hover:bg-cyan-400 transition-colors">
               View Projects <ArrowRight className="w-4 h-4" />
             </a>
-            <a href="/Renuka_CV.pdf" download="Renuka_Siriwardhana_CV.pdf" className="px-6 py-3 rounded-lg glass font-medium text-white flex items-center gap-2 hover:bg-white/10 transition-colors">
+            <a href="/Renuka_cv.pdf" download="Renuka_Siriwardhana_CV.pdf" className="px-6 py-3 rounded-lg glass font-medium text-white flex items-center gap-2 hover:bg-white/10 transition-colors">
               <Download className="w-4 h-4" /> Download Resume
             </a>
           </div>
