@@ -35,6 +35,8 @@ export default function Hero() {
                 'Aspiring Quality Assurance Engineer', 2000,
                 'Aspiring Python Developer', 2000,
                 'Aspiring Data Analyst', 2000,
+                'Aspiring Full Stack Developer', 2000,
+                'Aspiring UI/UX Designer', 2000,
                 'Aspiring Software Engineer', 2000,
                 'Aspiring AI Application Developer', 2000,
                 'Aspiring Computer Vision Enthusiast', 2000,
@@ -47,7 +49,8 @@ export default function Hero() {
           </div>
           
           <p className="text-slate-400 max-w-lg leading-relaxed">
-            Building intelligent software solutions by transforming complex AI concepts into practical, real-world applications.
+            Bridging the gap between AI and human interaction by designing and developing intelligent, full-stack software solutions and data-driven applications 
+  that transform complex concepts into seamless, real-world experiences.
           </p>
           
           <div className="flex flex-wrap gap-4 mt-4">

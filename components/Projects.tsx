@@ -37,7 +37,7 @@ export default function Projects() {
       image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
     },
     {
-      title: "DermaVision",
+      title: "Skin Cancer Detection ",
       featured: false,
       desc: "Deep Learning image classification project for automated skin cancer detection using medical images and CNNs.",
       tech: ["Python", "Deep Learning", "TensorFlow", "CNN"],

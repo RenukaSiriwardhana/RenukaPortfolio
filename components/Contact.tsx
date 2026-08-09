@@ -43,7 +43,7 @@ export default function Contact() {
               <div className="w-12 h-12 glass rounded-full flex items-center justify-center text-cyan-400"><Phone /></div>
               <div>
                 <p className="text-sm text-slate-400">Phone</p>
-                <a href="tel:0740173289" className="text-lg text-white font-medium hover:text-cyan-400 transition-colors block">
+                <a href="tel:+94740173289" className="text-lg text-white font-medium hover:text-cyan-400 transition-colors block">
                   0740173289
                 </a>
                 
