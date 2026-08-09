@@ -44,7 +44,7 @@ export default function Contact() {
               <div>
                 <p className="text-sm text-slate-400">Phone</p>
                 <a href="tel:+94740173289" className="text-lg text-white font-medium hover:text-cyan-400 transition-colors block">
-                  0740173289
+                  +94 74 017 3289
                 </a>
                 
               </div>
