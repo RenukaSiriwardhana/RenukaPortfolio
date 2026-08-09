@@ -38,8 +38,6 @@ export default function Hero() {
                 'Aspiring Full Stack Developer', 2000,
                 'Aspiring UI/UX Designer', 2000,
                 'Aspiring Software Engineer', 2000,
-                'Aspiring AI Application Developer', 2000,
-                'Aspiring Computer Vision Enthusiast', 2000,
                 'Aspiring Generative AI Enthusiast', 2000,
               ]}
               wrapper="span"
