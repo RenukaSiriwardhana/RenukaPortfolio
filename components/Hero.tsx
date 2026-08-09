@@ -31,14 +31,12 @@ export default function Hero() {
           <div className="text-xl md:text-2xl text-slate-400 font-light h-16">
             <TypeAnimation
               sequence={[
-                'Aspiring Applied AI Engineer', 2000,
-                'Aspiring Quality Assurance Engineer', 2000,
-                'Aspiring Python Developer', 2000,
-                'Aspiring Data Analyst', 2000,
-                'Aspiring Full Stack Developer', 2000,
-                'Aspiring UI/UX Designer', 2000,
-                'Aspiring Software Engineer', 2000,
-                'Aspiring Generative AI Enthusiast', 2000,
+                'Software Engineer', 2000,
+                'Applied AI Engineer', 2000,
+                'Machine Learning Engineer', 2000,
+                'Computer Vision Enthusiast', 2000,
+                'Android Developer', 2000,
+                'Python Developer', 2000,
               ]}
               wrapper="span"
               speed={50}
@@ -55,7 +53,7 @@ export default function Hero() {
             <a href="#projects" className="px-6 py-3 rounded-lg bg-cyan-500 text-[#050a14] font-semibold flex items-center gap-2 hover:bg-cyan-400 transition-colors">
               View Projects <ArrowRight className="w-4 h-4" />
             </a>
-            <a href="/resume.pdf" target="_blank" className="px-6 py-3 rounded-lg glass font-medium text-white flex items-center gap-2 hover:bg-white/10 transition-colors">
+            <a href="/Renuka_CV.pdf" download="Renuka_Siriwardhana_CV.pdf" className="px-6 py-3 rounded-lg glass font-medium text-white flex items-center gap-2 hover:bg-white/10 transition-colors">
               <Download className="w-4 h-4" /> Download Resume
             </a>
           </div>
@@ -70,7 +68,7 @@ export default function Hero() {
         >
           <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-full p-2 bg-gradient-to-tr from-cyan-500 via-purple-500 to-blue-500">
             <div className="w-full h-full rounded-full overflow-hidden border-4 border-[#050a14]">
-              {/* Replace profile.jpg in public folder with your actual image */}
+              {/* Replace profile.png in public folder with your actual image */}
               <img src="/profile.png" alt="Renuka Siriwardhana" className="w-full h-full object-cover" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800'; }} />
             </div>
             {/* Decorative elements */}
