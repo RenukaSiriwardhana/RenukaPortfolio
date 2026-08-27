@@ -26,15 +26,16 @@ export default function Projects() {
       desc: "Full-stack AI-powered recipe generator built with FastAPI and Google Gemini, featuring a mobile-first foody UI and local recipe history storage.",
       tech: ["Python", "FastAPI", "Google Gemini", "HTML/CSS", "JavaScript", "Cloud Deployment"],
       github: "https://github.com/RenukaSiriwardhana/SmartRecipeAI",
+      live: "https://smartrecipeai.onrender.com",
       image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800"
     },
-    
     {
       title: "Smart Task Manager",
-      featured: false,
+      featured: true, 
       desc: "Full-stack intelligent task management application integrated with Google Gemini API to generate actionable task plans and prioritize work.",
-      tech: ["Python", "Gemini API", "Full Stack", "AI Assistant"],
+      tech: ["Python", "Gemini API", "Full Stack", "AI Assistant", "Vercel"],
       github: "https://github.com/RenukaSiriwardhana/Smart-Task-Manager",
+      live: "https://smart-task-manager-teal.vercel.app/", 
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
     },
     {
@@ -115,10 +116,17 @@ export default function Projects() {
                 ))}
               </div>
               
+              {/* මෙතනදී Code ලින්ක් එක වගේම Live ලින්ක් එකක් තියෙනවා නම් Live Demo බටන් එකත් පෙන්වනවා */}
               <div className="flex items-center gap-4 mt-auto">
                 <a href={project.github} target="_blank" rel="noreferrer" className="text-slate-300 hover:text-white flex items-center gap-2 text-sm font-medium transition-colors">
                   <GithubIcon className="w-5 h-5" /> Code
                 </a>
+                
+                {project.live && (
+                  <a href={project.live} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5 text-sm font-medium transition-colors ml-auto">
+                    <ExternalLink className="w-4 h-4" /> Live Demo
+                  </a>
+                )}
               </div>
             </div>
           </motion.div>
