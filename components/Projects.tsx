@@ -21,6 +21,15 @@ export default function Projects() {
       image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
     },
     {
+      title: "Smart Recipe AI",
+      featured: true,
+      desc: "Full-stack AI-powered recipe generator built with FastAPI and Google Gemini, featuring a mobile-first foody UI and local recipe history storage.",
+      tech: ["Python", "FastAPI", "Google Gemini", "HTML/CSS", "JavaScript", "Cloud Deployment"],
+      github: "https://github.com/RenukaSiriwardhana/SmartRecipeAI",
+      image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800"
+    },
+    
+    {
       title: "Smart Task Manager",
       featured: false,
       desc: "Full-stack intelligent task management application integrated with Google Gemini API to generate actionable task plans and prioritize work.",
