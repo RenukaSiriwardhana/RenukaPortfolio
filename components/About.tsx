@@ -1,13 +1,29 @@
 "use client";
 import { motion } from "framer-motion";
-import { Code2, Brain, Cpu, Rocket } from "lucide-react";
+import { ShieldCheck, Bug, Code2, Brain } from "lucide-react";
 
 export default function About() {
   const highlights = [
-    { icon: <Brain className="text-purple-400"/>, title: "AI & Machine Learning", desc: "Passionate about Deep Learning, LLMs, and Neural Networks." },
-    { icon: <Code2 className="text-cyan-400"/>, title: "Software Engineering", desc: "Building scalable backend systems and intelligent automation." },
-    { icon: <Cpu className="text-blue-400"/>, title: "Computer Vision", desc: "Developing models for object detection and image classification." },
-    { icon: <Rocket className="text-emerald-400"/>, title: "Generative AI", desc: "Creating RAG pipelines and intelligent agent solutions." }
+    { 
+      icon: <ShieldCheck className="text-cyan-400"/>, 
+      title: "Quality Assurance", 
+      desc: "End-to-end testing — UI, API, DB, performance, security, and AI/LLM testing." 
+    },
+    { 
+      icon: <Bug className="text-purple-400"/>, 
+      title: "Bug Hunting", 
+      desc: "Found 16 bugs including 3 critical security vulnerabilities (auth bypass, IDOR)." 
+    },
+    { 
+      icon: <Code2 className="text-blue-400"/>, 
+      title: "Test Automation", 
+      desc: "Playwright, Selenium, PyTest, Postman, k6, and GitHub Actions CI/CD pipelines." 
+    },
+    { 
+      icon: <Brain className="text-emerald-400"/>, 
+      title: "AI & ML Testing", 
+      desc: "LLM evaluation, hallucination detection, prompt injection, and human-in-the-loop testing." 
+    }
   ];
 
   return (
@@ -22,13 +38,13 @@ export default function About() {
       <div className="grid md:grid-cols-2 gap-12">
         <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="space-y-6 text-slate-300 leading-relaxed text-lg">
           <p>
-            I am an undergraduate specializing in <strong className="text-white">Information & Communication Technology</strong> with a strong passion for Artificial Intelligence, Python development, Computer Vision, and Software Engineering.
+            I am an undergraduate specializing in <strong className="text-white">Information & Communication Technology</strong> with a strong passion for <strong className="text-cyan-400">Quality Assurance, Test Automation, and AI Testing</strong>.
           </p>
           <p>
-            I enjoy transforming complex AI concepts into practical real-world applications by building intelligent software solutions using <strong className="text-cyan-400">Large Language Models, Retrieval-Augmented Generation (RAG), Deep Learning</strong>, and modern software engineering practices.
+            I enjoy finding bugs before users do — building automation frameworks with <strong className="text-cyan-400">Playwright, Selenium, PyTest, and Postman</strong>, testing REST APIs and databases, running performance tests with k6, and evaluating AI/LLM responses for hallucinations and prompt injection.
           </p>
           <p>
-            My goal is to become an Applied AI Engineer while continuously expanding my expertise in Generative AI, Machine Learning, Backend Development, and intelligent automation.
+            My goal is to become a <strong className="text-white">QA Engineer / SDET</strong> while combining my AI/ML knowledge to test modern intelligent systems — including LLM-based assistants, RAG pipelines, and Generative AI applications.
           </p>
         </motion.div>
 

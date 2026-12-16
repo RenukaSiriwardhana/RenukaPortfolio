@@ -13,6 +13,14 @@ const GithubIcon = ({ className }: { className?: string }) => (
 export default function Projects() {
   const projects = [
     {
+      title: "SafeHarbor Insurance Portal — QA Project",
+      featured: true,
+      desc: "End-to-end QA testing for an insurance portal (Flask + SQLite + AI Assistant). Found 16 bugs (3 Critical security: auth bypass, IDOR). Built Playwright/Selenium/API/DB test suites, k6 load testing, AI hallucination testing, and GitHub Actions CI/CD.",
+      tech: ["Python", "Playwright", "Selenium", "PyTest", "Postman", "SQLite", "k6", "GitHub Actions", "AI Testing"],
+      github: "https://github.com/RenukaSiriwardhana/safeharbor-qa",
+      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=800"
+    },
+    {
       title: "Nexus AI Assistant",
       featured: true,
       desc: "An intelligent document analysis platform powered by Hybrid Retrieval-Augmented Generation (Hybrid RAG). Upload PDFs, ask questions natively, and get AI-powered responses.",
@@ -31,11 +39,11 @@ export default function Projects() {
     },
     {
       title: "Smart Task Manager",
-      featured: true, 
+      featured: true,
       desc: "Full-stack intelligent task management application integrated with Google Gemini API to generate actionable task plans and prioritize work.",
       tech: ["Python", "Gemini API", "Full Stack", "AI Assistant", "Vercel"],
       github: "https://github.com/RenukaSiriwardhana/Smart-Task-Manager",
-      live: "https://smart-task-manager-teal.vercel.app/", 
+      live: "https://smart-task-manager-teal.vercel.app/",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
     },
     {
@@ -116,7 +124,6 @@ export default function Projects() {
                 ))}
               </div>
               
-              {/* මෙතනදී Code ලින්ක් එක වගේම Live ලින්ක් එකක් තියෙනවා නම් Live Demo බටන් එකත් පෙන්වනවා */}
               <div className="flex items-center gap-4 mt-auto">
                 <a href={project.github} target="_blank" rel="noreferrer" className="text-slate-300 hover:text-white flex items-center gap-2 text-sm font-medium transition-colors">
                   <GithubIcon className="w-5 h-5" /> Code

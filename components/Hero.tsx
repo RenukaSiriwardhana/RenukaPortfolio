@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import { Download, ArrowRight, Terminal, BrainCircuit } from "lucide-react";
+import { Download, ArrowRight, ShieldCheck, Bug } from "lucide-react";
 import { TypeAnimation } from "react-type-animation";
 
 export default function Hero() {
@@ -20,7 +20,8 @@ export default function Hero() {
           className="flex flex-col gap-6"
         >
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 w-fit">
-            <Terminal className="w-4 h-4 text-cyan-400" />
+            <ShieldCheck className="w-4 h-4 text-cyan-400" />
+            <span className="text-xs text-cyan-400 font-medium">QA Engineer / SDET</span>
           </div>
           
           <h3 className="text-5xl md:text-7xl font-bold text-white leading-tight">
@@ -31,11 +32,11 @@ export default function Hero() {
           <div className="text-xl md:text-2xl text-slate-400 font-light h-16">
             <TypeAnimation
               sequence={[
-                'Software Engineer', 2000,
-                'Applied AI Engineer', 2000,
-                'Machine Learning Engineer', 2000,
-                'Computer Vision Enthusiast', 2000,
-                'Android Developer', 2000,
+                'QA Engineer', 2000,
+                'SDET', 2000,
+                'Test Automation Engineer', 2000,
+                'AI & LLM Testing', 2000,
+                'Manual + Automated QA', 2000,
                 'Python Developer', 2000,
               ]}
               wrapper="span"
@@ -45,13 +46,13 @@ export default function Hero() {
           </div>
           
           <p className="text-slate-400 max-w-lg leading-relaxed">
-            Bridging the gap between AI and human interaction by designing and developing intelligent, full-stack software solutions and data-driven applications 
-  that transform complex concepts into seamless, real-world experiences.
+            Ensuring software quality through end-to-end testing — UI, API, database, performance, security, and AI/LLM evaluation. 
+            I find bugs before users do, build automation frameworks, and combine my AI/ML knowledge to test intelligent systems.
           </p>
           
           <div className="flex flex-wrap gap-4 mt-4">
             <a href="#projects" className="px-6 py-3 rounded-lg bg-cyan-500 text-[#050a14] font-semibold flex items-center gap-2 hover:bg-cyan-400 transition-colors">
-              View Projects <ArrowRight className="w-4 h-4" />
+              View QA Projects <ArrowRight className="w-4 h-4" />
             </a>
             <a href="/Renuka_cv.pdf" download="Renuka_Siriwardhana_CV.pdf" className="px-6 py-3 rounded-lg glass font-medium text-white flex items-center gap-2 hover:bg-white/10 transition-colors">
               <Download className="w-4 h-4" /> Download Resume
@@ -73,7 +74,7 @@ export default function Hero() {
             </div>
             {/* Decorative elements */}
             <div className="absolute -top-4 -right-4 glass p-3 rounded-xl animate-bounce">
-              <BrainCircuit className="w-6 h-6 text-cyan-400" />
+              <Bug className="w-6 h-6 text-cyan-400" />
             </div>
           </div>
         </motion.div>
