@@ -1,33 +1,38 @@
 "use client";
 import { motion } from "framer-motion";
-import { Terminal, Bot, Settings, Layers, Layout } from "lucide-react";
+import { Terminal, Bot, Settings, Layers, Layout, ShieldCheck, Bug } from "lucide-react";
 
 export default function Skills() {
   const skillCategories = [
     {
-      title: "Artificial Intelligence",
-      icon: <Bot className="w-6 h-6 text-purple-400" />,
-      skills: ["Machine Learning", "Deep Learning", "Computer Vision", "Generative AI", "LLMs", "RAG", "Prompt Engineering", "YOLOv8", "TensorFlow", "PyTorch"]
+      title: "QA & Test Automation",
+      icon: <ShieldCheck className="w-6 h-6 text-cyan-400" />,
+      skills: ["Playwright", "Selenium", "PyTest", "Postman", "k6", "API Testing", "UI Testing", "Database Testing", "Manual Testing", "Regression Testing", "Test Planning", "Bug Reporting"]
     },
     {
-      title: "Web Design & Development",
-      icon: <Layout className="w-6 h-6 text-pink-400" />,
-      skills: ["React.js", "Next.js", "Tailwind CSS", "Framer Motion", "UI/UX Design", "Responsive Web Design"]
+      title: "AI & LLM Testing",
+      icon: <Bot className="w-6 h-6 text-purple-400" />,
+      skills: ["LLM Evaluation", "Hallucination Testing", "Prompt Injection", "AI Governance", "Human-in-the-Loop", "RAG Testing", "Accuracy Testing", "Consistency Testing"]
     },
     {
       title: "Programming Languages",
-      icon: <Terminal className="w-6 h-6 text-cyan-400" />,
-      skills: ["Python", "Java", "SQL", "JavaScript", "HTML", "CSS"]
+      icon: <Terminal className="w-6 h-6 text-blue-400" />,
+      skills: ["Python", "JavaScript", "SQL", "Java", "HTML", "CSS"]
     },
     {
-      title: "Frameworks & Libraries",
-      icon: <Layers className="w-6 h-6 text-blue-400" />,
-      skills: ["Streamlit", "LangChain", "Tkinter", "Android", "ChromaDB", "PDFPlumber", "Gemini API"]
-    },
-    {
-      title: "Software Development",
+      title: "DevOps & CI/CD",
       icon: <Settings className="w-6 h-6 text-emerald-400" />,
-      skills: ["Backend Development", "REST APIs", "CRUD Applications", "OOP", "Git", "GitHub", "Version Control"]
+      skills: ["GitHub Actions", "Git", "CI/CD Pipelines", "Version Control", "Jira", "Agile/Scrum", "Bug Lifecycle"]
+    },
+    {
+      title: "Artificial Intelligence",
+      icon: <Layers className="w-6 h-6 text-pink-400" />,
+      skills: ["Machine Learning", "Deep Learning", "Computer Vision", "Generative AI", "LangChain", "TensorFlow", "PyTorch", "YOLOv8"]
+    },
+    {
+      title: "Web Design & Development",
+      icon: <Layout className="w-6 h-6 text-yellow-400" />,
+      skills: ["React.js", "Next.js", "FastAPI", "Flask", "Tailwind CSS", "REST APIs", "SQLite", "UI/UX Design"]
     }
   ];
 
