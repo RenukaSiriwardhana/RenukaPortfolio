@@ -1,28 +1,38 @@
 "use client";
 import { motion } from "framer-motion";
-import { Terminal, Bot, Settings, ShieldCheck } from "lucide-react";
+import { Terminal, Bot, Settings, Layers, Layout, ShieldCheck, Bug } from "lucide-react";
 
 export default function Skills() {
   const skillCategories = [
     {
       title: "QA & Test Automation",
       icon: <ShieldCheck className="w-6 h-6 text-cyan-400" />,
-      skills: ["Playwright", "Selenium", "PyTest", "Postman", "k6", "API Testing", "UI Testing", "Manual Testing", "Bug Reporting"]
+      skills: ["Playwright", "Selenium", "PyTest", "Postman", "k6", "API Testing", "UI Testing", "Database Testing", "Manual Testing", "Regression Testing", "Test Planning", "Bug Reporting"]
     },
     {
       title: "AI & LLM Testing",
       icon: <Bot className="w-6 h-6 text-purple-400" />,
-      skills: ["LLM Evaluation", "Hallucination Testing", "Prompt Injection", "AI Governance", "Human-in-the-Loop", "RAG Testing", "Accuracy Testing", "Consistency Testing"]
+      skills: ["LLM Evaluation", "Hallucination Testing", "Prompt Injection", "RAG" , "Accuracy Testing", "Consistency Testing"]
     },
     {
-      title: "Programming",
+      title: "Programming Languages",
       icon: <Terminal className="w-6 h-6 text-blue-400" />,
-      skills: ["Python", "JavaScript", "SQL", "Java"]
+      skills: ["Python", "JavaScript", "SQL", "Java", "HTML", "CSS"]
     },
     {
       title: "DevOps & CI/CD",
       icon: <Settings className="w-6 h-6 text-emerald-400" />,
-      skills: ["GitHub Actions", "Git", "CI/CD Pipelines", "Jira", "Agile/Scrum"]
+      skills: ["GitHub Actions", "Git", "CI/CD Pipelines", "Version Control", "Agile/Scrum", "Bug Lifecycle"]
+    },
+    {
+      title: "Artificial Intelligence",
+      icon: <Layers className="w-6 h-6 text-pink-400" />,
+      skills: ["Machine Learning", "Deep Learning", "Computer Vision", "Generative AI", "LangChain", "TensorFlow", "PyTorch", "YOLOv8"]
+    },
+    {
+      title: "Web Design & Development",
+      icon: <Layout className="w-6 h-6 text-yellow-400" />,
+      skills: ["React.js", "Next.js", "FastAPI", "Flask", "Tailwind CSS", "REST APIs", "SQLite", "UI/UX Design"]
     }
   ];
 
@@ -36,7 +46,7 @@ export default function Skills() {
         </h2>
       </motion.div>
 
-      <div className="grid md:grid-cols-2 gap-6">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {skillCategories.map((cat, idx) => (
           <motion.div 
             key={idx}
