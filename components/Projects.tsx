@@ -21,21 +21,21 @@ export default function Projects() {
       image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=800"
     },
     {
+      title: "Smart Recipe AI — Full Stack + QA",
+      featured: true,
+      desc: "AI-powered recipe generator (FastAPI + Gemini) with full QA test suite. Found and fixed a critical model selection bug on live deployment. API + AI tests (accuracy, language, prompt injection) with 100% pass after fix.",
+      tech: ["FastAPI", "Google Gemini", "PyTest", "API Testing", "AI Testing", "Cloud Deployment", "Bug Lifecycle"],
+      github: "https://github.com/RenukaSiriwardhana/SmartRecipeAI",
+      live: "https://smartrecipeai.onrender.com",
+      image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
       title: "Nexus AI Assistant",
       featured: true,
       desc: "An intelligent document analysis platform powered by Hybrid Retrieval-Augmented Generation (Hybrid RAG). Upload PDFs, ask questions natively, and get AI-powered responses.",
       tech: ["Python", "Streamlit", "LangChain", "Gemini AI", "ChromaDB", "RAG"],
       github: "https://github.com/RenukaSiriwardhana/Nexus-AI-Assistant",
       image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
-    },
-    {
-      title: "Smart Recipe AI",
-      featured: true,
-      desc: "Full-stack AI-powered recipe generator built with FastAPI and Google Gemini, featuring a mobile-first foody UI and local recipe history storage.",
-      tech: ["Python", "FastAPI", "Google Gemini", "HTML/CSS", "JavaScript", "Cloud Deployment"],
-      github: "https://github.com/RenukaSiriwardhana/SmartRecipeAI",
-      live: "https://smartrecipeai.onrender.com",
-      image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800"
     },
     {
       title: "Smart Task Manager",
