@@ -56,7 +56,16 @@ export default function Experience() {
           </h3>
           <div className="glass-card p-6 rounded-xl">
             <div className="flex flex-wrap gap-3">
-              {["Applied AI Engineering", "Software Engineering", "Python Development", "Computer Vision", "Machine Learning", "Generative AI", "QA Automation"].map((interest, idx) => (
+              {[
+                "QA Automation",
+                "Playwright",
+                "Selenium WebDriver",
+                "API Testing",
+                "Python Development",
+                "CI/CD Pipelines",
+                "Performance Testing",
+                "Software Engineering"
+              ].map((interest, idx) => (
                 <span key={idx} className="px-4 py-2 bg-white/5 rounded-lg text-sm text-slate-300 border border-white/10 hover:border-blue-400 hover:text-blue-400 transition-colors cursor-default">
                   {interest}
                 </span>
