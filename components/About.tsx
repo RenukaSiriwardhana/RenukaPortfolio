@@ -12,7 +12,7 @@ export default function About() {
     { 
       icon: <Bug className="text-purple-400"/>, 
       title: "Bug Hunting", 
-      desc: "Found 16 bugs including 3 critical security vulnerabilities (auth bypass, IDOR)." 
+      desc: "I can identify and report software defects by applying structured testing methods and clear documentation." 
     },
     { 
       icon: <Code2 className="text-blue-400"/>, 

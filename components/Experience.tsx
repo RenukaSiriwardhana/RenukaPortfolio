@@ -60,11 +60,16 @@ export default function Experience() {
                 "QA Automation",
                 "Playwright",
                 "Selenium WebDriver",
+                "SDLC & STLC",
                 "API Testing",
                 "Python Development",
                 "CI/CD Pipelines",
                 "Performance Testing",
-                "Software Engineering"
+                "Software Engineering",
+                "Manual Testing",
+                "Test Case Design",
+                "Bug Tracking & Reporting", 
+                "Functional Testing"
               ].map((interest, idx) => (
                 <span key={idx} className="px-4 py-2 bg-white/5 rounded-lg text-sm text-slate-300 border border-white/10 hover:border-blue-400 hover:text-blue-400 transition-colors cursor-default">
                   {interest}

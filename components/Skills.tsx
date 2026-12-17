@@ -1,18 +1,18 @@
 "use client";
 import { motion } from "framer-motion";
-import { Terminal, Bot, Settings, Layers, Layout, ShieldCheck, Bug } from "lucide-react";
+import { Terminal, Settings, Layers, Layout, ShieldCheck, Bug, TestTube } from "lucide-react";
 
 export default function Skills() {
   const skillCategories = [
     {
-      title: "QA & Test Automation",
+      title: "QA & Manual Testing",
       icon: <ShieldCheck className="w-6 h-6 text-cyan-400" />,
-      skills: ["Playwright", "Selenium", "PyTest", "Postman", "k6", "API Testing", "UI Testing", "Database Testing", "Manual Testing", "Regression Testing", "Test Planning", "Bug Reporting"]
+      skills: ["Manual Testing", "Test Case Preparation", "Bug Reporting", "Functional Testing", "Regression Testing", "Exploratory Testing", "SDLC & STLC", "Test Planning"]
     },
     {
-      title: "AI & LLM Testing",
-      icon: <Bot className="w-6 h-6 text-purple-400" />,
-      skills: ["LLM Evaluation", "Hallucination Testing", "Prompt Injection", "RAG" , "Accuracy Testing", "Consistency Testing"]
+      title: "Test Automation",
+      icon: <TestTube className="w-6 h-6 text-purple-400" />,
+      skills: ["Playwright", "Selenium", "PyTest", "Postman", "k6", "API Testing", "UI Testing", "Database Testing", "Page Object Model"]
     },
     {
       title: "Programming Languages",
@@ -22,17 +22,17 @@ export default function Skills() {
     {
       title: "DevOps & CI/CD",
       icon: <Settings className="w-6 h-6 text-emerald-400" />,
-      skills: ["GitHub Actions", "Git", "CI/CD Pipelines", "Version Control", "Agile/Scrum", "Bug Lifecycle"]
+      skills: ["GitHub Actions", "Git", "CI/CD Pipelines", "Version Control", "Agile", "Bug Lifecycle"]
     },
     {
-      title: "Artificial Intelligence",
+      title: "AI & LLM Testing",
       icon: <Layers className="w-6 h-6 text-pink-400" />,
-      skills: ["Machine Learning", "Deep Learning", "Computer Vision", "Generative AI", "LangChain", "TensorFlow", "PyTorch", "YOLOv8"]
+      skills: [ "Object Detection", "Computer Vision","Deep Learning","Model Evaluation","Integration","Machine Learning","RAG "]
     },
     {
-      title: "Web Design & Development",
+      title: "Web Development",
       icon: <Layout className="w-6 h-6 text-yellow-400" />,
-      skills: ["React.js", "Next.js", "FastAPI", "Flask", "Tailwind CSS", "REST APIs", "SQLite", "UI/UX Design"]
+      skills: ["React.js", "Next.js", "FastAPI", "Flask", "Tailwind CSS", "REST APIs", "SQLite"]
     }
   ];
 
