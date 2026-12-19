@@ -30,6 +30,14 @@ export default function Projects() {
       image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800"
     },
     {
+      title: "Selenium Web Automation Project",
+      featured: true,
+      desc: "Cross-browser web automation using Selenium WebDriver with JavaScript (Node.js + Chrome) and Python (Firefox). Built scripts for form automation, web scraping, data-driven testing, and cross-browser login flows with error handling, logging, and screenshots.",
+      tech: ["JavaScript", "Python", "Selenium WebDriver", "Node.js", "XPath", "CSS Selectors", "CSV", "Git"],
+      github: "https://github.com/RenukaSiriwardhana/selenium-automation-project",
+      image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"
+    },
+    {
       title: "Nexus AI Assistant",
       featured: true,
       desc: "An intelligent document analysis platform powered by Hybrid Retrieval-Augmented Generation (Hybrid RAG). Upload PDFs, ask questions natively, and get AI-powered responses.",
