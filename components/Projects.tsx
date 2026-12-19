@@ -1,3 +1,4 @@
+
 "use client";
 import { motion } from "framer-motion";
 import { ExternalLink, Star } from "lucide-react";
@@ -13,6 +14,26 @@ const GithubIcon = ({ className }: { className?: string }) => (
 export default function Projects() {
   const projects = [
     {
+      title: "SmartStationery QA Automation Framework",
+      featured: true,
+      desc: "End-to-end QA automation framework for Odoo ERP using Python, PyTest, and Playwright with Page Object Model (POM). Covers UI automation, Postman API testing, k6 performance testing, Jira defect management, and GitHub Actions CI/CD. Identified 3 high-severity bugs, including invoice tax miscalculation, inventory overselling, and API failures under load.",
+      tech: [
+        "Python",
+        "PyTest",
+        "Playwright",
+        "POM",
+        "Odoo ERP",
+        "Postman",
+        "API Testing",
+        "k6",
+        "Jira",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      github: "https://github.com/RenukaSiriwardhana/smartstationery-qa",
+      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
       title: "SafeHarbor Insurance Portal — QA Project",
       featured: true,
       desc: "End-to-end QA testing for an insurance portal (Flask + SQLite + AI Assistant). Found 16 bugs (3 Critical security: auth bypass, IDOR). Built Playwright/Selenium/API/DB test suites, k6 load testing, AI hallucination testing, and GitHub Actions CI/CD.",
@@ -20,6 +41,7 @@ export default function Projects() {
       github: "https://github.com/RenukaSiriwardhana/safeharbor-qa",
       image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=800"
     },
+    
     {
       title: "Smart Recipe AI — Full Stack + QA",
       featured: true,
